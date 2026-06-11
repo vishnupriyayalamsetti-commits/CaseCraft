@@ -1,0 +1,6 @@
+{
+  "name": "CaseCraft",
+  "description": "CaseCraft is a premium phone case showroom and online store. Explore high-quality, durable cases for virtually any phone brand and model.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
